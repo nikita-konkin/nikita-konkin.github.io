@@ -81,9 +81,7 @@ One radio follows one sweep, so a station whose sounding fell during another's r
 
 ## A document on the physics of chirp ionograms
 
-Beside the code sits a document, "Oblique Chirp Ionograms": how an ionogram forms, what its traces mean and where the console can mislead. The document has 16 parts; the new one, Part 11, is about group-delay dispersion (GDD): the slope of a trace, dτ/df, which decides how wide a band the path carries undistorted.
-
-The numbers come from this path: 19,033 one-megahertz slope estimates of the lower 1F ray, from 583 soundings on 4–9 February 2026, with the MUF between 18 and 32.4 MHz. The median follows 7.5·(1/√(1 − f/MUF) − 1) µs/MHz. On the console's screen this dispersion is invisible: even 35 µs/MHz lifts a trace by only 1.4 µs across a 41 kHz column — about 6 % of a cell. The document's interactive models have moved into a separate playground, the subject of the next breakdown.
+Beside the code sits a document, "Oblique Chirp Ionograms": how an ionogram forms, what its traces mean and where the console can mislead. The document has 16 parts. The document's interactive models have moved into a separate playground, the subject of the next breakdown.
 
 The document is maintained like code. The latest commit fixes places that its own tables and formulas contradict: for example, doubling the FFT length doubles the frequency step rather than halving it. Another note explains why two ISZF transmitters, in Magadan and Norilsk, are not heard in Yoshkar-Ola: their antennas point at Irkutsk.
 

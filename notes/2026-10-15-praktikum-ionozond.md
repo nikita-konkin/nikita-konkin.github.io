@@ -1,4 +1,4 @@
-# Практикум ionozond: дисперсия, ячейки ионограммы и сутки на трассе — в моделях, которые можно двигать
+# Практикум ionozond: синхронизация, ячейки ионограммы и сутки на трассе — в моделях, которые можно двигать
 
 Post: `_articles/ionozond_playground/2026-10-15-praktikum-ionozond.md`  
 Project: `ionozond_playground`
