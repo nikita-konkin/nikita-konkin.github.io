@@ -12,7 +12,7 @@ authors:
 summary: "A practical look at a polyglot service architecture for Excel validation, XML generation, and Docker-based deployment."
 translation_of: 2026-06-01-vk-uchebno-prakticheskaya.md
 links:
-  demo: "https://xn----etb9agicel.xn--p1ai/"
+  demo: "https://volgatech-itrc.ru/"
   repo: "https://github.com/nikita-konkin/diploma_supplement_service"
 tags: [programming, backend, python, java, docker, microservices, fastapi]
 ---
@@ -79,5 +79,5 @@ This eliminates the "works only on my machine" situation and the manual installa
 
 The project is open source under the MIT license and available without registration or restrictions: you can run the live demo, deploy the service locally, or study the source code.
 
-- Demo: [пгту-ртф.рф](https://xn----etb9agicel.xn--p1ai/)
+- Demo: [volgatech-itrc.ru](https://volgatech-itrc.ru/)
 - Source code: [github.com/nikita-konkin/diploma_supplement_service](https://github.com/nikita-konkin/diploma_supplement_service)

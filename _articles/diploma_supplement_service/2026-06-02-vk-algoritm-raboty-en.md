@@ -12,7 +12,7 @@ authors:
 summary: "A step-by-step explanation of the service pipeline from Excel parsing and validation to final XML generation."
 translation_of: 2026-06-02-vk-algoritm-raboty.md
 links:
-  demo: "https://xn----etb9agicel.xn--p1ai/"
+  demo: "https://volgatech-itrc.ru/"
   repo: "https://github.com/nikita-konkin/diploma_supplement_service"
 tags: [programming, python, pandas, openpyxl, algorithms, data-processing]
 ---
@@ -130,5 +130,5 @@ df_final
 
 The project is open source under the MIT license. You can run your own file, see the highlighting, and study the algorithm in the source code.
 
-- Demo: [пгту-ртф.рф](https://xn----etb9agicel.xn--p1ai/)
+- Demo: [volgatech-itrc.ru](https://volgatech-itrc.ru/)
 - Source code: [github.com/nikita-konkin/diploma_supplement_service](https://github.com/nikita-konkin/diploma_supplement_service)

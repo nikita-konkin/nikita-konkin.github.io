@@ -11,7 +11,7 @@ authors:
   - Никита Конкин
 summary: "Пошаговый разбор алгоритма: разбор Excel, сопоставление дисциплин, подсветка проблемных ячеек и сборка XML."
 links:
-  demo: "https://xn----etb9agicel.xn--p1ai/"
+  demo: "https://volgatech-itrc.ru/"
   repo: "https://github.com/nikita-konkin/diploma_supplement_service"
 tags: [программирование, python, pandas, openpyxl, алгоритмы, обработкаданных]
 ---
@@ -129,5 +129,5 @@ XML «КиберДиплом 3.5.1»
 
 Проект открыт под лицензией MIT. Можно запустить собственный файл, увидеть подсветку и разобрать алгоритм по исходному коду.
 
-- Демонстрация: [пгту-ртф.рф](https://xn----etb9agicel.xn--p1ai/)
+- Демонстрация: [volgatech-itrc.ru](https://volgatech-itrc.ru/)
 - Исходный код: [github.com/nikita-konkin/diploma_supplement_service](https://github.com/nikita-konkin/diploma_supplement_service)

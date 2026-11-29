@@ -13,7 +13,7 @@ authors:
 summary: "An update about diagnostics: errors propagated across service boundaries, a record of every request, logs that survive a container restart, and the first automated test runner."
 translation_of: 2026-08-27-diagnostika-oshibok.md
 links:
-  demo: "https://xn----etb9agicel.xn--p1ai/"
+  demo: "https://volgatech-itrc.ru/"
   repo: "https://github.com/nikita-konkin/diploma_supplement_service"
 tags: [programming, java, python, docker, logging, testing]
 ---
@@ -176,5 +176,5 @@ All suites are run together by `test-all.ps1`, which creates the virtual environ
 
 The project is open under the MIT licence. The diagnostics can be tried on your own file: a deliberately wrong sheet or date will produce a specific reason rather than a `500`.
 
-- Demo: [пгту-ртф.рф](https://xn----etb9agicel.xn--p1ai/)
+- Demo: [volgatech-itrc.ru](https://volgatech-itrc.ru/)
 - Source: [github.com/nikita-konkin/diploma_supplement_service](https://github.com/nikita-konkin/diploma_supplement_service)

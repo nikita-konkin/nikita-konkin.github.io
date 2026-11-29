@@ -17,7 +17,7 @@ links:
 tags: [programming, python, fastapi, security, reports, visualisation]
 ---
 
-Several times a semester, teachers enter attestation scores on the university's RITM portal: each student gets a score in each discipline, and a score below the minimum means a failed attestation, marked Н/А. After each attestation the department prepares a short report: how many students passed in full, which groups and disciplines have many failures, and where the department stands among the others. These reports used to be built by my scripts on the command line. Since late October they come from the «Отчёт по аттестации» (attestation report) service on the [пгту-ртф.рф](https://xn----etb9agicel.xn--p1ai/attestation) site, which any teacher can use.
+Several times a semester, teachers enter attestation scores on the university's RITM portal: each student gets a score in each discipline, and a score below the minimum means a failed attestation, marked Н/А. After each attestation the department prepares a short report: how many students passed in full, which groups and disciplines have many failures, and where the department stands among the others. These reports used to be built by my scripts on the command line. Since late October they come from the «Отчёт по аттестации» (attestation report) service on the [volgatech-itrc.ru](https://volgatech-itrc.ru/attestation) site, which any teacher can use.
 
 The service pulls two of the portal's reports from RITM: the attestation of each group of the department, and the share of passed attestations by department across the university. From them it builds a short report formatted to the Russian GOST standard, detailed reports for bachelor's and master's programmes, and a summary shown right on the page.
 
@@ -99,5 +99,5 @@ There is no real student data in the repository. The tests build the portal's ex
 
 ## Availability
 
-- The service: [пгту-ртф.рф/attestation](https://xn----etb9agicel.xn--p1ai/attestation), sign-in with a RITM account
+- The service: [volgatech-itrc.ru/attestation](https://volgatech-itrc.ru/attestation), sign-in with a RITM account
 - Source code: [github.com/nikita-konkin/attestation-report-service](https://github.com/nikita-konkin/attestation-report-service)
