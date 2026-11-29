@@ -13,7 +13,7 @@ authors:
 summary: "A code review and a reconciliation against real input data produced 27 defects. The worst class was silent: a student dropped out of the XML with no error. How silent gaps became explicit errors, why the date fix from the previous breakdown was itself a defect, and how the rule for multi-semester courses was first decided and then written into code."
 translation_of: 2026-09-25-revizija-defektov.md
 links:
-  demo: "https://xn----etb9agicel.xn--p1ai/"
+  demo: "https://volgatech-itrc.ru/"
   repo: "https://github.com/nikita-konkin/diploma_supplement_service"
 tags: [programming, python, java, validation, security, personal-data]
 ---
@@ -146,5 +146,5 @@ Alongside the review, a draft architecture was prepared for an open-source repla
 
 The project is open under the MIT licence; the defect list and the draft architecture are in the repository's `docs/` directory.
 
-- Demo: [пгту-ртф.рф](https://xn----etb9agicel.xn--p1ai/)
+- Demo: [volgatech-itrc.ru](https://volgatech-itrc.ru/)
 - Source: [github.com/nikita-konkin/diploma_supplement_service](https://github.com/nikita-konkin/diploma_supplement_service)

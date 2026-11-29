@@ -12,7 +12,7 @@ authors:
   - Никита Конкин
 summary: "Обновление про диагностику: сквозная передача ошибок между сервисами, журнал каждого запроса, логи, переживающие перезапуск контейнера, и первый автоматический тест-раннер."
 links:
-  demo: "https://xn----etb9agicel.xn--p1ai/"
+  demo: "https://volgatech-itrc.ru/"
   repo: "https://github.com/nikita-konkin/diploma_supplement_service"
 tags: [программирование, java, python, docker, логирование, тестирование]
 ---
@@ -175,5 +175,5 @@ assert birth_date == "2001-02-03", "ДатаРожд contains a time component"
 
 Проект открыт под лицензией MIT. Диагностику можно проверить на собственном файле: заведомо неверный лист или дата покажут не «500», а конкретную причину.
 
-- Демонстрация: [пгту-ртф.рф](https://xn----etb9agicel.xn--p1ai/)
+- Демонстрация: [volgatech-itrc.ru](https://volgatech-itrc.ru/)
 - Исходный код: [github.com/nikita-konkin/diploma_supplement_service](https://github.com/nikita-konkin/diploma_supplement_service)

@@ -12,7 +12,7 @@ authors:
   - Никита Конкин
 summary: "Ревизия кода и сверка с реальными входными данными дали 27 дефектов. Худший класс — молчаливые: студент выпадал из XML без ошибки. Разбор того, как тихие пропуски стали явными ошибками, почему исправление дат из прошлого разбора само оказалось дефектом и как правило для многосеместровых дисциплин сначала решили, а затем записали в код."
 links:
-  demo: "https://xn----etb9agicel.xn--p1ai/"
+  demo: "https://volgatech-itrc.ru/"
   repo: "https://github.com/nikita-konkin/diploma_supplement_service"
 tags: [программирование, python, java, валидация, безопасность, персональные-данные]
 ---
@@ -145,5 +145,5 @@ def credits_of(hours: float) -> int:
 
 Проект открыт под лицензией MIT; перечень дефектов и черновик архитектуры находятся в каталоге `docs/` репозитория.
 
-- Демонстрация: [пгту-ртф.рф](https://xn----etb9agicel.xn--p1ai/)
+- Демонстрация: [volgatech-itrc.ru](https://volgatech-itrc.ru/)
 - Исходный код: [github.com/nikita-konkin/diploma_supplement_service](https://github.com/nikita-konkin/diploma_supplement_service)

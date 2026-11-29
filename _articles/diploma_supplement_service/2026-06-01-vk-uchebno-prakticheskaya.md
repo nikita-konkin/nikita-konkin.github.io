@@ -11,7 +11,7 @@ authors:
   - Никита Конкин
 summary: "Разбор архитектуры сервиса автоматизации дипломных приложений: Java API, Python-обработка Excel, XML-генерация и Docker Compose."
 links:
-  demo: "https://xn----etb9agicel.xn--p1ai/"
+  demo: "https://volgatech-itrc.ru/"
   repo: "https://github.com/nikita-konkin/diploma_supplement_service"
 tags: [программирование, backend, python, java, docker, микросервисы, fastapi]
 featured: true
@@ -79,5 +79,5 @@ docker-compose up --build
 
 Проект открыт под лицензией MIT и доступен без регистрации и ограничений: можно запустить демонстрационную версию, развернуть сервис локально или изучить исходный код.
 
-- Демонстрация: [пгту-ртф.рф](https://xn----etb9agicel.xn--p1ai/)
+- Демонстрация: [volgatech-itrc.ru](https://volgatech-itrc.ru/)
 - Исходный код: [github.com/nikita-konkin/diploma_supplement_service](https://github.com/nikita-konkin/diploma_supplement_service)
