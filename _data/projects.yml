@@ -8,7 +8,7 @@
   description: Сервис для проверки Excel-ведомостей, подсветки проблемных данных и сборки XML-файлов для приложений к дипломам.
   description_en: A service for validating Excel grade sheets, highlighting problematic data, and assembling XML files for diploma supplements.
   repo: https://github.com/nikita-konkin/diploma_supplement_service
-  demo: https://xn----etb9agicel.xn--p1ai/
+  demo: https://volgatech-itrc.ru/
   stack:
     - Java
     - Python
@@ -185,8 +185,8 @@
   status: "Открытое тестирование"
   status_ru: "Открытое тестирование"
   status_en: "Open beta"
-  description: "Клиент личного кабинета работника ПГТУ (Волгатех) для Android, iOS и браузера: расписание занятий и экзаменов, профиль с учебной нагрузкой, служебная записка по иностранным группам и отчёт о почасовой нагрузке в формате .docx, заполнение формы учебной нагрузки на портале по расписанию и встроенный почтовый клиент. Работает поверх существующего API университета, не изменяя его."
-  description_en: "A client for the Volgatech (Volga State University of Technology) staff cabinet on Android, iOS and the web: class and exam schedules, a profile with teaching load, the foreign-groups memo and the hourly-load report as .docx files, filling the portal's teaching-workload form from the schedule, and a built-in mail client. It works on top of the university's existing API without changing it."
+  description: "Клиент личного кабинета работника ПГТУ (Волгатех) для Android, iOS и браузера: расписание занятий и экзаменов, профиль с учебной нагрузкой, служебная записка по иностранным группам и отчёт о почасовой нагрузке в формате .docx, заполнение формы учебной нагрузки на портале по расписанию — в приложении на Android и закладкой в браузере — и встроенный почтовый клиент. Работает поверх существующего API университета, не изменяя его."
+  description_en: "A client for the Volgatech (Volga State University of Technology) staff cabinet on Android, iOS and the web: class and exam schedules, a profile with teaching load, the foreign-groups memo and the hourly-load report as .docx files, filling the portal's teaching-workload form from the schedule (in the Android app or with a browser bookmarklet), and a built-in mail client. It works on top of the university's existing API without changing it."
   repo: https://github.com/nikita-konkin/volgatech.corp
   demo: https://github.com/nikita-konkin/volgatech.corp/releases/latest
   demo_label_ru: "Скачать APK"
@@ -203,14 +203,14 @@
     - "Вход по JWT с автообновлением: токены хранятся в защищённом хранилище ОС, пароль кабинета не сохраняется; необязательная блокировка отпечатком или PIN-кодом."
     - "Встроенный почтовый клиент для университетского Exchange (EWS, NTLMv2) — в отдельной сборке по выбору; пароль почты хранится в хранилище ОС и удаляется при выходе."
     - "Браузерная версия для iPhone и компьютера, обновления из приложения с проверкой SHA-256, напоминания о парах, виджет и тема Liquid Glass с проверкой контраста тестами."
-    - "«Учебная нагрузка» на Android заполняет месячную форму портала по расписанию через встроенный браузер: только дисциплины выбранной кафедры, список изменений «было → стало» перед сохранением и вход на портал без хранения пароля."
+    - "«Учебная нагрузка» на Android заполняет месячную форму портала по расписанию через встроенный браузер: только дисциплины выбранной кафедры, список изменений «было → стало» перед сохранением и вход на портал без хранения пароля. За компьютером те же часы переносит в форму закладка браузера."
   highlights_en:
     - "A schedule with an offline cache: the saved copy shows at once and refreshes in the background, the next week is prefetched, and a week overview shows gaps and the number of classes."
     - "The memo on foreign-student groups and the Form 28 appendix on hourly load are assembled from the schedule and shared as .docx files; class topics follow a plan that carries on from one report to the next."
     - "JWT sign-in with automatic refresh: tokens live in the OS keystore and the cabinet password is never stored; an optional fingerprint or PIN app lock."
     - "A built-in mail client for the university's Exchange (EWS, NTLMv2) in a separate, opt-in build; the mail password lives in the OS keystore and is removed on sign-out."
     - "A browser version for iPhone and computers, in-app updates checked by SHA-256, lesson reminders, a widget and a Liquid Glass theme with contrast checked by tests."
-    - "A teaching-workload section on Android fills the portal's monthly form from the schedule through an embedded browser: only the chosen department's disciplines, a before → after list of changes before saving, and a portal sign-in that stores no password."
+    - "A teaching-workload section on Android fills the portal's monthly form from the schedule through an embedded browser: only the chosen department's disciplines, a before → after list of changes before saving, and a portal sign-in that stores no password. On a computer, a browser bookmarklet carries the same hours into the form."
 
 - slug: conf_kit
   name: conf-kit
@@ -295,8 +295,8 @@
   status: "В разработке"
   status_ru: "В разработке"
   status_en: "Work in progress"
-  description: "Комплект для наклонного ЛЧМ-зондирования ионосферы: приём, консоль оператора на Qt5 и Qwt, восстановленная по бинарнику программы с утерянными исходниками, форматы записей и продуктов и документ о физике ЛЧМ-ионограмм. Консоль запускается в браузере через Docker и noVNC."
-  description_en: "A suite for oblique chirp sounding of the ionosphere: acquisition, an operator console in Qt5 and Qwt recovered from the binary of a program whose source was lost, capture and product formats, and a document on the physics of chirp ionograms. The console runs in a browser through Docker and noVNC."
+  description: "Комплект для наклонного ЛЧМ-зондирования ионосферы: приём на USRP N210 или HackRF One, консоль оператора на Qt5 и Qwt, восстановленная по бинарнику программы с утерянными исходниками, форматы записей и продуктов и документ о физике ЛЧМ-ионограмм. Консоль запускается в браузере через Docker и noVNC."
+  description_en: "A suite for oblique chirp sounding of the ionosphere: acquisition with a USRP N210 or a HackRF One, an operator console in Qt5 and Qwt recovered from the binary of a program whose source was lost, capture and product formats, and a document on the physics of chirp ionograms. The console runs in a browser through Docker and noVNC."
   repo: https://github.com/nikita-konkin/ionozond
   demo: https://konkin-nikita.ru/ionozond-playground/
   demo_label_ru: "Интерактивные модели"
@@ -315,11 +315,13 @@
     - "Файл продуктов .lfp в 2000 раз меньше 80-мегабайтной записи: тяжёлая обработка выполняется один раз."
     - "Ионограмма строится во время приёма, длина БПФ задаётся для каждой станции, а расписание проверяется на потерю сеансов."
     - "Окно эха сохраняет фазу каждого сеанса за 1,57 МБ, побитово совпадая с эталоном; запись удаляется только после проверки окна."
+    - "Для HackRF полоса приёма выбирается по предыдущему сеансу: над верхней частотой эха остаётся 2 МГц, без эха полоса возвращается к началу развёртки."
   highlights_en:
     - "Recovered from an unstripped binary and checked against the original: calls to its functions under gdb, a byte-identical configuration, spectra agreeing to 1.7·10⁻¹³."
     - "An .lfp products file 2000 times smaller than the 80 MB capture: the heavy processing happens once."
     - "The ionogram is drawn during reception, the FFT length is set per station, and the schedule is checked for lost soundings."
     - "An echo window keeps each sounding's phase in 1.57 MB, bit-identical to the reference; a capture is deleted only after its window is verified."
+    - "For the HackRF the receive band follows the previous sounding: 2 MHz stay free above the echo top, and without an echo the band returns to the start of the sweep."
 
 - slug: ionozond_playground
   name: ionozond-playground
@@ -328,8 +330,8 @@
   status: "Учебный проект"
   status_ru: "Учебный проект"
   status_en: "Educational project"
-  description: "Статический сайт на русском и английском: семь моделей к документу о наклонных ЛЧМ-ионограммах — дисперсия групповой задержки и предельная полоса, способы её измерить, ошибка момента старта, длина БПФ, расписание станций, суточный ход и вертикальное зондирование, — полный текст документа в виде вики и глоссарий, имитатор КВ-канала на реальных сеансах с заметками, шестью схемами и блок-схемой, а также чтение АЧХ и ФЧХ моды из записи сеанса по подканалам."
-  description_en: "A static site in Russian and English: seven models for a document on oblique chirp ionograms — group-delay dispersion and the widest usable band, ways to measure it, start-time errors, FFT length, the station schedule, the daily course and vertical sounding — the document's full text as a wiki and a glossary, an HF channel simulator on real soundings with notes, six boards and a block diagram, and a mode's amplitude and phase response read off a sounding's recording by subchannel."
+  description: "Статический сайт на русском и английском: пять моделей к документу о наклонных ЛЧМ-ионограммах — ошибка момента старта, длина БПФ, расписание станций, суточный ход и вертикальное зондирование, — полный текст документа в виде вики и глоссарий, имитатор КВ-канала на реальных сеансах с заметками, пятью схемами и блок-схемой."
+  description_en: "A static site in Russian and English: five models for a document on oblique chirp ionograms — start-time errors, FFT length, the station schedule, the daily course and vertical sounding — the document's full text as a wiki and a glossary, an HF channel simulator on real soundings with notes, five boards and a block diagram."
   repo: https://github.com/nikita-konkin/ionozond-playground
   demo: https://konkin-nikita.ru/ionozond-playground/
   demo_label_ru: "Открыть практикум"
@@ -341,17 +343,13 @@
     - NumPy
     - GitHub Actions
   highlights:
-    - "Закон дисперсии с этой трассы: медиана 19 033 оценок по 583 сеансам, b = 7,52 при R² = 0,975."
     - "Без библиотек и без сборки: графики нарисованы вручную в SVG, сайт открывается с диска."
     - "Каждая модель проверена независимо на Python; работа над моделями нашла противоречия в самом документе, и их исправили в исходнике."
     - "Имитатор канала проверяет себя сам: реальный сеанс ставится в ряд двенадцати копий, синтезированных по его состоянию, и вердикт выносится в сигмах."
-    - "АЧХ и ФЧХ моды читаются из реальной записи по подканалам; окна с перекрытием сохраняют фазу там, где окна подряд теряют обороты: 7 из 8888 шагов против 38 из 48."
   highlights_en:
-    - "A dispersion law from this path: the median of 19,033 estimates over 583 soundings, b = 7.52 with R² = 0.975."
     - "No libraries and no build: the charts are drawn by hand in SVG, and the site opens from disk."
     - "Each model is checked independently in Python; work on the models found contradictions in the document itself, and they were fixed at the source."
     - "The channel simulator checks itself: the real sounding is put among twelve copies synthesised from its state, and the verdict is given in sigmas."
-    - "A mode's amplitude and phase response is read off a real recording by subchannel; overlapping windows keep the phase where back-to-back ones lose turns, 7 in 8,888 steps against 38 in 48."
 
 - slug: ionostation_public
   name: ionostation-public
@@ -360,8 +358,8 @@
   status: "Работает"
   status_ru: "Работает"
   status_en: "Live"
-  description: "Публичная страница хаба наклонного ЛЧМ-зондирования: сеанс в процессе с отставанием около 10 секунд, последние ионограммы, ряды МНЧ и ННЧ за месяц и экспериментальный прогноз МНЧ рядом с опорными методами. Хаб остаётся в закрытой сети; стек Docker на открытом сервере только копирует разрешённую папку статических файлов и отдаёт её через nginx."
-  description_en: "The public page of an oblique chirp-sounding hub: the sounding in progress about 10 seconds behind, the latest ionograms, a month of MUF and LOF series, and an experimental MUF forecast beside reference methods. The hub stays on its closed network; a Docker stack on an open server only copies an allow-listed folder of static files and serves it through nginx."
+  description: "Публичная страница хаба наклонного ЛЧМ-зондирования: сеанс в процессе с отставанием около 10 секунд, последние ионограммы, ряды МНЧ и ННЧ за месяц и экспериментальный прогноз МНЧ рядом с опорными методами, сверка прогноза с измерениями по дням, оценки в пропусках ряда и скачивание окон эха за период. Хаб остаётся в закрытой сети; стек Docker на открытом сервере только копирует разрешённую папку статических файлов и отдаёт её через nginx."
+  description_en: "The public page of an oblique chirp-sounding hub: the sounding in progress about 10 seconds behind, the latest ionograms, a month of MUF and LOF series, an experimental MUF forecast beside reference methods, a day-by-day check of the forecast against measurements, estimates inside gaps of the series, and echo windows downloadable for a period. The hub stays on its closed network; a Docker stack on an open server only copies an allow-listed folder of static files and serves it through nginx."
   demo: https://ionostation.volgatech-itrc.ru/
   demo_label_ru: "Открыть страницу"
   demo_label_en: "Open the page"
@@ -375,10 +373,12 @@
     - "Хаб не выставляется наружу: публичная сторона копирует только разрешённую папку статических файлов, без проксирования к его API."
     - "Текущий сеанс копируется каждые 10 секунд, результаты — каждые 5 минут, архив окон эха — в собственном цикле, чтобы не задерживать живую картинку."
     - "Только GET и HEAD, строгая политика содержимого, файлы с именами по времени сеанса кэшируются на год."
+    - "Пропуски в ряду МНЧ до 18 часов заполняются оценками, отмеченными отдельным цветом; ошибка прогноза видна по каждым суткам."
   highlights_en:
     - "The hub is never exposed: the public side copies only an allow-listed folder of static files, with no proxying to its API."
     - "The current sounding is copied every 10 seconds, the results every 5 minutes, and the echo-window archive on a loop of its own so it cannot delay the live picture."
     - "GET and HEAD only, a strict content policy, and files named after their sounding's time cached for a year."
+    - "Gaps of up to 18 hours in the MUF series are filled with estimates marked in a colour of their own; the forecast error is shown for each day."
 
 - slug: ionoreview
   name: ionoreview
