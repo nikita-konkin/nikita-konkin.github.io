@@ -11,8 +11,36 @@
   <a class="button" href="https://disk.konkin-nikita.ru/s/EYqPtEGD7Q3ZykC/download" download="Oborbot.exe">{{ page.windows }} · EXE · 613 {{ page.megabytes }}</a>
   <a class="button" href="https://disk.konkin-nikita.ru/s/w24SCf7NSBe5Kr2/download" download="Oborbot-macOS.zip">{{ page.macos }} · ZIP · 473 {{ page.megabytes }}</a>
 </div>
+<p id="downloads-link"><a href="https://disk.konkin-nikita.ru/oborbot/total">{{ page.totals }}</a></p>
+<p id="downloads" hidden>{{ page.downloads }} <strong data-count="total"></strong> · Windows <span data-count="windows"></span> · macOS <span data-count="macos"></span></p>
+<script>
+(async function () {
+  const panel = document.getElementById('downloads');
+  try {
+    const response = await fetch('https://disk.konkin-nikita.ru/oborbot/downloads.json', {
+      credentials: 'omit',
+      referrerPolicy: 'no-referrer',
+      signal: AbortSignal.timeout(6000)
+    });
+    if (!response.ok) return;
+    const counts = await response.json();
+    for (const field of panel.querySelectorAll('[data-count]')) {
+      const value = counts[field.dataset.count];
+      if (!Number.isSafeInteger(value) || value < 0) return;
+      field.textContent = value.toLocaleString(document.documentElement.lang);
+    }
+    document.getElementById('downloads-link').hidden = true;
+    panel.hidden = false;
+  } catch (error) {
+    console.warn('Download statistics unavailable', error);
+  }
+})();
+</script>
 <p><small>© OpenStreetMap contributors · <a href="https://www.openstreetmap.org/copyright">ODbL 1.0</a> · <a href="https://disk.konkin-nikita.ru/s/YSXKAcpRPAz7iKg/download" download="2033-NevaBay.zip">{{ page.geodata }} (ZIP)</a></small></p>
 
+<h2>{{ page.campaign }}</h2>
+<p>{{ page.journey }}</p>
+<p>{{ page.route }}</p>
 <h2>{{ page.heading }}</h2>
 <p>{{ page.story }}</p>
 <div class="screens screens-wide">
@@ -23,4 +51,9 @@
     {% include screen.html src=src wide=true width=1440 height=810 caption=caption %}
   {% endfor %}
 </div>
+<h2>{{ page.garage }}</h2>
+<p>{{ page.fleet }}</p>
+<p>{{ page.extras }}</p>
+<h2>{{ page.radio }}</h2>
+<p>{{ page.music }}</p>
 <a class="button button--small" href="{{ page.url | remove: 'oborbot/' | relative_url }}#oborbot">← {{ page.back }}</a>

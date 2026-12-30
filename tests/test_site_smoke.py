@@ -165,3 +165,10 @@ def test_analytics_snippet_runs_no_third_party_code() -> None:
 def test_game_page_offers_each_build(filename: str) -> None:
     template = _read_text(ROOT / "_includes" / "page_oborbot.html")
     assert f'download="{filename}"' in template, f"Game page does not offer {filename}"
+
+
+@pytest.mark.smoke
+@pytest.mark.parametrize("endpoint", ["downloads.json", "total"])
+def test_game_page_links_to_public_download_statistics(endpoint: str) -> None:
+    template = _read_text(ROOT / "_includes" / "page_oborbot.html")
+    assert f"https://disk.konkin-nikita.ru/oborbot/{endpoint}" in template, f"Missing public endpoint {endpoint}"
