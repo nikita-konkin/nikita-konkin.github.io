@@ -169,6 +169,6 @@ def test_game_page_offers_each_build(filename: str) -> None:
 
 @pytest.mark.smoke
 @pytest.mark.parametrize("endpoint", ["downloads.json", "total"])
-def test_game_page_links_to_public_download_statistics(endpoint: str) -> None:
+def test_game_page_does_not_expose_download_statistics(endpoint: str) -> None:
     template = _read_text(ROOT / "_includes" / "page_oborbot.html")
-    assert f"https://disk.konkin-nikita.ru/oborbot/{endpoint}" in template, f"Missing public endpoint {endpoint}"
+    assert f"https://disk.konkin-nikita.ru/oborbot/{endpoint}" not in template, f"Game page still references {endpoint}"
