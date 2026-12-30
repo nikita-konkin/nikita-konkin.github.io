@@ -83,6 +83,11 @@ appear in a technology name, so it is a safe join separator before uniq/sort. {%
       {% endif %}
 
       <div class="project-card__links">
+        {% if project.page %}
+          {% assign path = project.page %}
+          {% if current_lang == 'en' %}{% assign path = path | prepend: '/en' %}{% endif %}
+          <a class="button button--small" href="{{ path | relative_url }}">{% if current_lang == 'en' %}Project page{% else %}Страница проекта{% endif %}</a>
+        {% endif %}
         {% if project.repo %}
           <a class="button button--small" href="{{ project.repo }}">{{ project_repo_label }}</a>
         {% endif %}

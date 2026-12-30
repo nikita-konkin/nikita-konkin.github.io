@@ -68,9 +68,9 @@
     </a>
 
     <div class="site-header__controls">
-      <button type="button" class="site-nav-toggle" aria-expanded="false" aria-controls="site-nav">
+      <button type="button" class="site-nav-toggle" aria-label="{{ menu_label }}" aria-expanded="false" aria-controls="site-nav">
         <span class="site-nav-toggle__icon" aria-hidden="true"></span>
-        {{ menu_label }}
+        <span class="site-nav-toggle__label">{{ menu_label }}</span>
       </button>
 
       <nav class="site-nav" id="site-nav" aria-label="{{ nav_label }}">

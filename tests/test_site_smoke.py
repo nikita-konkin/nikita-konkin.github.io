@@ -12,12 +12,14 @@ PUBLIC_PAGES = [
     ROOT / "index.html",
     ROOT / "blog.html",
     ROOT / "projects.html",
+    ROOT / "oborbot.html",
     ROOT / "tags.html",
     ROOT / "about.md",
     ROOT / "404.md",
     ROOT / "en" / "index.html",
     ROOT / "en" / "blog.html",
     ROOT / "en" / "projects.html",
+    ROOT / "en" / "oborbot.html",
     ROOT / "en" / "tags.html",
     ROOT / "en" / "about.md",
     ROOT / "en" / "404.html",
@@ -27,6 +29,7 @@ TEMPLATE_FILES = [
     ROOT / "_includes" / "article_card.html",
     ROOT / "_includes" / "page_landing.html",
     ROOT / "_includes" / "page_projects.html",
+    ROOT / "_includes" / "page_oborbot.html",
     ROOT / "_includes" / "page_blog.html",
     ROOT / "_layouts" / "article.html",
 ]
@@ -38,6 +41,7 @@ TRANSLATED_PAGE_PAIRS = [
     (ROOT / "index.html", ROOT / "en" / "index.html", "/en/", "/"),
     (ROOT / "blog.html", ROOT / "en" / "blog.html", "/en/blog/", "/blog/"),
     (ROOT / "projects.html", ROOT / "en" / "projects.html", "/en/projects/", "/projects/"),
+    (ROOT / "oborbot.html", ROOT / "en" / "oborbot.html", "/en/projects/oborbot/", "/projects/oborbot/"),
     (ROOT / "tags.html", ROOT / "en" / "tags.html", "/en/tags/", "/tags/"),
     (ROOT / "about.md", ROOT / "en" / "about.md", "/en/about/", "/about/"),
     (ROOT / "404.md", ROOT / "en" / "404.html", "/en/404.html", "/404.html"),
@@ -154,3 +158,10 @@ def test_analytics_snippet_runs_no_third_party_code() -> None:
     assert "<script src" not in text and "gc.zgo.at" not in text, (
         "analytics.html loads a third-party script instead of sending one image request"
     )
+
+
+@pytest.mark.smoke
+@pytest.mark.parametrize("filename", ["Oborbot.exe", "Oborbot-macOS.zip", "2033-NevaBay.zip"])
+def test_game_page_offers_each_build(filename: str) -> None:
+    template = _read_text(ROOT / "_includes" / "page_oborbot.html")
+    assert f'download="{filename}"' in template, f"Game page does not offer {filename}"

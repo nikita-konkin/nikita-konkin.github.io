@@ -25,6 +25,21 @@
     - XML generation in the target “CyberDiploma 3.5.1” format.
     - Polyglot architecture with separate API, data-processing, and XML-generation layers.
 
+- slug: oborbot
+  name: oborbot
+  title: 2033 — Груз ответственности
+  title_en: 2033 — The Weight of Responsibility
+  status: In development
+  status_ru: В разработке
+  status_en: In development
+  description: Зимнее приключение за рулём ЗИЛа на берегах Невской губы. У Михи есть один вечер, чтобы доставить ёлку весом 7,6 тонны.
+  description_en: A winter trucking adventure on Neva Bay. Mikha has one evening to deliver a 7.6-tonne Christmas tree in his old ZIL.
+  page: /projects/oborbot/
+  stack:
+    - Godot
+    - GDScript
+    - Blender
+
 - slug: attestation_report_service
   name: attestation-report-service
   title: "Отчёт по аттестации — отчёты кафедры по данным портала РИТМ"

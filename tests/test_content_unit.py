@@ -57,9 +57,13 @@ def test_projects_have_required_contract_fields() -> None:
         assert isinstance(project.get("stack"), list) and project["stack"], (
             f"{project['slug']} must declare a non-empty stack"
         )
-        assert project.get("repo") or project.get("demo") or project.get("references"), (
+        assert project.get("repo") or project.get("demo") or project.get("references") or project.get("page"), (
             f"{project['slug']} must have at least one public link"
         )
+        if project.get("page"):
+            for prefix in ("", "en"):
+                source = ROOT / prefix / (project["slug"] + ".html")
+                assert f"permalink: {('/' + prefix) if prefix else ''}{project['page']}" in source.read_text(encoding="utf-8"), f"{source} does not match the project link"
         if project.get("highlights"):
             assert isinstance(project["highlights"], list), (
                 f"{project['slug']} highlights must stay a list"

@@ -1898,6 +1898,18 @@ h4,
 
 }
 
+@media (max-width: 374px) {
+  .site-nav-toggle__label {
+    display: none;
+  }
+
+  .site-nav-toggle {
+    justify-content: center;
+    width: 2.6rem;
+    padding: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

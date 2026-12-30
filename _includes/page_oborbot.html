@@ -1,0 +1,26 @@
+{% assign trailer_id = '7a32bb4fba1f1858f05529d041cfd059' %}
+<figure class="screen screen-wide">
+  <iframe src="https://rutube.ru/play/embed/{{ trailer_id }}/" title="{{ page.trailer }}"
+          width="1280" height="720" loading="lazy" allowfullscreen
+          allow="encrypted-media; picture-in-picture; fullscreen"
+          style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:12px"></iframe>
+  <figcaption>{{ page.trailer }} · <a href="https://rutube.ru/video/{{ trailer_id }}/">RUTUBE</a> · <a href="{{ '/assets/oborbot/trailer.mp4' | relative_url }}">MP4 (720p)</a></figcaption>
+</figure>
+
+<div class="project-card__links">
+  <a class="button" href="https://disk.konkin-nikita.ru/s/EYqPtEGD7Q3ZykC/download" download="Oborbot.exe">{{ page.windows }} · EXE · 613 {{ page.megabytes }}</a>
+  <a class="button" href="https://disk.konkin-nikita.ru/s/w24SCf7NSBe5Kr2/download" download="Oborbot-macOS.zip">{{ page.macos }} · ZIP · 473 {{ page.megabytes }}</a>
+</div>
+<p><small>© OpenStreetMap contributors · <a href="https://www.openstreetmap.org/copyright">ODbL 1.0</a> · <a href="https://disk.konkin-nikita.ru/s/YSXKAcpRPAz7iKg/download" download="2033-NevaBay.zip">{{ page.geodata }} (ZIP)</a></small></p>
+
+<h2>{{ page.heading }}</h2>
+<p>{{ page.story }}</p>
+<div class="screens screens-wide">
+  {% assign shots = 'cab,bay,traffic,cargo' | split: ',' %}
+  {% for shot in shots %}
+    {% assign src = '/assets/oborbot/' | append: shot | append: '.webp' %}
+    {% assign caption = page.captions[forloop.index0] %}
+    {% include screen.html src=src wide=true width=1440 height=810 caption=caption %}
+  {% endfor %}
+</div>
+<a class="button button--small" href="{{ page.url | remove: 'oborbot/' | relative_url }}#oborbot">← {{ page.back }}</a>
