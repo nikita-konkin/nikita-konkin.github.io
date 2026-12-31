@@ -168,6 +168,13 @@ def test_game_page_offers_each_build(filename: str) -> None:
 
 
 @pytest.mark.smoke
+@pytest.mark.parametrize(("page", "size"), [("oborbot.html", "557 718 410"), ("en/oborbot.html", "557,718,410")])
+def test_game_page_helps_with_a_damaged_android_download(page: str, size: str) -> None:
+    template = _read_text(ROOT / "_includes" / "page_oborbot.html")
+    assert size in _front_matter(ROOT / page).get("repair", "") and "{{ page.repair }}" in template, f"{page} does not explain a damaged Android download"
+
+
+@pytest.mark.smoke
 @pytest.mark.parametrize("endpoint", ["downloads.json", "total"])
 def test_game_page_does_not_expose_download_statistics(endpoint: str) -> None:
     template = _read_text(ROOT / "_includes" / "page_oborbot.html")
