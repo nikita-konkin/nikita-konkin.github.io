@@ -10,7 +10,27 @@
 <div class="project-card__links">
   <a class="button" href="https://disk.konkin-nikita.ru/s/EYqPtEGD7Q3ZykC/download" download="Oborbot.exe">{{ page.windows }} · EXE · 613 {{ page.megabytes }}</a>
   <a class="button" href="https://disk.konkin-nikita.ru/s/w24SCf7NSBe5Kr2/download" download="Oborbot-macOS.zip">{{ page.macos }} · ZIP · 473 {{ page.megabytes }}</a>
+  <a class="button" href="https://disk.konkin-nikita.ru/s/xSekxkaDd8LYJ7L/download" download="Oborbot-Linux-x86_64.tar.gz">{{ page.linux }} · 452 {{ page.megabytes }}</a>
 </div>
+
+<h2>{{ page.install }}</h2>
+<details>
+  <summary>Linux Mint · x86_64</summary>
+  <p>{{ page.extract }}</p>
+  <pre><code>chmod +x Oborbot.x86_64
+./Oborbot.x86_64</code></pre>
+  <p>{{ page.opengl }}</p>
+  <pre><code>./Oborbot.x86_64 --rendering-method gl_compatibility</code></pre>
+</details>
+<details>
+  <summary>macOS 11+ · Intel / Apple Silicon</summary>
+  <p>{{ page.unpack }}</p>
+  <p>{{ page.gatekeeper }} <a href="https://support.apple.com/{{ page.apple_locale }}/102445">{{ page.apple_help }}</a></p>
+</details>
+<details>
+  <summary>Windows · x86_64</summary>
+  <p>{{ page.exe }}</p>
+</details>
 <p><small>© OpenStreetMap contributors · <a href="https://www.openstreetmap.org/copyright">ODbL 1.0</a> · <a href="https://disk.konkin-nikita.ru/s/YSXKAcpRPAz7iKg/download" download="2033-NevaBay.zip">{{ page.geodata }} (ZIP)</a></small></p>
 
 <h2>{{ page.campaign }}</h2>

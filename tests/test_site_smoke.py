@@ -161,7 +161,7 @@ def test_analytics_snippet_runs_no_third_party_code() -> None:
 
 
 @pytest.mark.smoke
-@pytest.mark.parametrize("filename", ["Oborbot.exe", "Oborbot-macOS.zip", "2033-NevaBay.zip"])
+@pytest.mark.parametrize("filename", ["Oborbot.exe", "Oborbot-macOS.zip", "Oborbot-Linux-x86_64.tar.gz", "2033-NevaBay.zip"])
 def test_game_page_offers_each_build(filename: str) -> None:
     template = _read_text(ROOT / "_includes" / "page_oborbot.html")
     assert f'download="{filename}"' in template, f"Game page does not offer {filename}"
