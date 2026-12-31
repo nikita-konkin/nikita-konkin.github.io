@@ -179,4 +179,4 @@ def test_game_page_links_to_the_source_repository() -> None:
     projects = yaml.safe_load(_read_text(ROOT / "_data" / "projects.yml"))
     game = next(project for project in projects if project["slug"] == "oborbot")
     template = _read_text(ROOT / "_includes" / "page_oborbot.html")
-    assert game.get("repo") == "https://github.com/nikita-konkin/oborbot-truck" and "{{ game.repo }}" in template, "Game source link is missing"
+    assert game.get("repo") == "https://github.com/nikita-konkin/oborbot-truck" and '<a class="button" href="{{ game.repo }}">' in template.partition("<iframe")[0], "Game source button is missing above the trailer"

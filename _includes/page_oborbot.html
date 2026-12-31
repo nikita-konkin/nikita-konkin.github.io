@@ -1,3 +1,10 @@
+{% assign game = site.data.projects | where: "slug", "oborbot" | first %}
+{% assign label = 'repo_label_' | append: page.lang %}
+<div class="project-card__links">
+  <a class="button" href="{{ game.repo }}">{{ game[label] }}</a>
+  <a class="button button--small" href="{{ game.repo }}/issues">{{ page.issues }}</a>
+</div>
+
 {% assign trailer_id = '7a32bb4fba1f1858f05529d041cfd059' %}
 <figure class="screen screen-wide">
   <iframe src="https://rutube.ru/play/embed/{{ trailer_id }}/" title="{{ page.trailer }}"
@@ -13,9 +20,6 @@
   <a class="button" href="https://disk.konkin-nikita.ru/s/xSekxkaDd8LYJ7L/download" download="Oborbot-Linux-x86_64.tar.gz">{{ page.linux }} · 452 {{ page.megabytes }}</a>
 </div>
 
-{% assign game = site.data.projects | where: "slug", "oborbot" | first %}
-{% assign label = 'repo_label_' | append: page.lang %}
-<p><a href="{{ game.repo }}">{{ game[label] }}</a> · <a href="{{ game.repo }}/issues">{{ page.issues }}</a></p>
 <p>{{ page.source_note }}</p>
 
 <h2>{{ page.install }}</h2>
