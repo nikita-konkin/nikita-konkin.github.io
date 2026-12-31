@@ -35,6 +35,9 @@
   description: Зимнее приключение за рулём ЗИЛа на берегах Невской губы. У Михи есть один вечер, чтобы доставить ёлку весом 7,6 тонны.
   description_en: A winter trucking adventure on Neva Bay. Mikha has one evening to deliver a 7.6-tonne Christmas tree in his old ZIL.
   page: /projects/oborbot/
+  repo: https://github.com/nikita-konkin/oborbot-truck
+  repo_label_ru: Исходный код на GitHub
+  repo_label_en: Source code on GitHub
   stack:
     - Godot
     - GDScript
