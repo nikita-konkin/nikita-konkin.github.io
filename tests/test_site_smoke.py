@@ -232,6 +232,28 @@ def test_game_page_credits_each_music_source(page: str, source: str) -> None:
 
 
 @pytest.mark.smoke
+def test_game_cast_has_a_recording_of_each_character() -> None:
+    cast = yaml.safe_load(_read_text(ROOT / "_data" / "oborbot_voices.yml"))
+    clips = {path.stem for path in (ROOT / "assets" / "oborbot" / "voices").glob("*.m4a")}
+    assert len(cast) == 11 and {item["clip"] for item in cast} == clips, "Voices section lacks a recording of some character"
+
+
+@pytest.mark.smoke
+@pytest.mark.parametrize("field", ["ru", "en", "role_ru", "role_en", "line_ru", "line_en"])
+def test_game_cast_describes_each_character(field: str) -> None:
+    cast = yaml.safe_load(_read_text(ROOT / "_data" / "oborbot_voices.yml"))
+    assert all(item.get(field) for item in cast), f"Voices section lacks {field} of some character"
+
+
+@pytest.mark.smoke
+@pytest.mark.parametrize("page", ["oborbot.html", "en/oborbot.html"])
+@pytest.mark.parametrize("source", ["https://huggingface.co/datasets/Aniemore/resd", "https://github.com/snakers4/silero-models"])
+def test_game_page_credits_each_voice_source(page: str, source: str) -> None:
+    template = _read_text(ROOT / "_includes" / "page_oborbot.html")
+    assert source in _front_matter(ROOT / page).get("voices_credits", "") and "{{ page.voices_credits }}" in template, f"{page} does not credit {source}"
+
+
+@pytest.mark.smoke
 @pytest.mark.parametrize("endpoint", ["downloads.json", "total"])
 def test_game_page_does_not_expose_download_statistics(endpoint: str) -> None:
     template = _read_text(ROOT / "_includes" / "page_oborbot.html")

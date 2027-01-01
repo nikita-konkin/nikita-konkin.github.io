@@ -1490,6 +1490,9 @@ h4,
 }
 
 .prose .station {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   margin: 0;
 }
 

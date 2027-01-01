@@ -130,6 +130,17 @@
   {% endfor %}
 </table>
 <p>{{ page.viewers_note }}</p>
+<h2>{{ page.voices }}</h2>
+<p>{{ page.voices_text }}</p>
+<div class="stations">
+  {% for voice in site.data.oborbot_voices %}
+    {% assign role = 'role_' | append: page.lang %}
+    {% assign line = 'line_' | append: page.lang %}
+    {% assign src = '/assets/oborbot/voices/' | append: voice.clip | append: '.m4a' %}
+    <figure class="station"><figcaption><strong>{{ voice[page.lang] }}</strong> · {{ voice[role] }}<br>{{ voice[line] }}</figcaption><audio controls preload="none" src="{{ src | relative_url }}" aria-label="{{ voice[page.lang] }}"></audio></figure>
+  {% endfor %}
+</div>
+<p>{{ page.voices_credits }}</p>
 <h2>{{ page.radio }}</h2>
 <p>{{ page.music }}</p>
 <div class="stations">
