@@ -254,6 +254,27 @@ def test_game_page_credits_each_voice_source(page: str, source: str) -> None:
 
 
 @pytest.mark.smoke
+def test_funny_english_has_a_recording_of_each_joke() -> None:
+    jokes = yaml.safe_load(_read_text(ROOT / "_data" / "oborbot_english.yml"))
+    clips = {path.stem for path in (ROOT / "assets" / "oborbot" / "english").glob("*.m4a")}
+    assert jokes and {item["clip"] for item in jokes} == clips, "English section lacks a recording of some joke"
+
+
+@pytest.mark.smoke
+@pytest.mark.parametrize("field", ["line", "reply_ru", "reply_en"])
+def test_funny_english_writes_out_each_joke(field: str) -> None:
+    jokes = yaml.safe_load(_read_text(ROOT / "_data" / "oborbot_english.yml"))
+    assert all(item.get(field) for item in jokes), f"English section lacks {field} of some joke"
+
+
+@pytest.mark.smoke
+@pytest.mark.parametrize("page", ["oborbot.html", "en/oborbot.html"])
+def test_funny_english_links_to_its_stream(page: str) -> None:
+    template = _read_text(ROOT / "_includes" / "page_oborbot.html")
+    assert "https://www.youtube.com/watch?v=n0-1a-R6o-8" in _front_matter(ROOT / page).get("english_credits", "") and "{{ page.english_credits }}" in template, f"{page} does not link to the stream with the jokes"
+
+
+@pytest.mark.smoke
 @pytest.mark.parametrize("endpoint", ["downloads.json", "total"])
 def test_game_page_does_not_expose_download_statistics(endpoint: str) -> None:
     template = _read_text(ROOT / "_includes" / "page_oborbot.html")

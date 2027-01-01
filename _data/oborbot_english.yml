@@ -1,0 +1,24 @@
+- clip: hello-brother
+  line: "Hello, brother."
+  reply_ru: "Хэллоу, Миха. Дальше давай по-русски, тут зима."
+  reply_en: "Hello, Mikha. Russian from here on, please. It’s winter out there."
+- clip: yes-go-it
+  line: "Yes, go it!"
+  reply_ru: "Поехали, Миха. Твой английский нас потом догонит."
+  reply_en: "Let’s go, Mikha. Your English can catch up with us later."
+- clip: my-english
+  line: "I think it’s not very good, my English. My English very bad."
+  reply_ru: "Миха, я заметил. Навигатор тоже."
+  reply_en: "I noticed, Mikha. So did the satnav."
+- clip: feel-me-wonderful
+  line: "Maybe I feel me wonderful."
+  reply_ru: "Визор сел криво, Миха. Но ты чувствуй, не мешаю."
+  reply_en: "Your visor’s on crooked, Mikha. But go ahead and feel, don’t mind me."
+- clip: maybe-tomorrow
+  line: "Maybe tomorrow my stream will be interesting. Maybe not. I don’t know."
+  reply_ru: "Ставлю рубль на второе, Миха."
+  reply_en: "My rouble’s on the second one, Mikha."
+- clip: with-my-accent
+  line: "And used in your game, with my language, with my accent, but with my voice."
+  reply_ru: "Голос взяли. Акцент поедет отдельным грузом."
+  reply_en: "We’ve loaded the voice. The accent will travel as separate cargo."

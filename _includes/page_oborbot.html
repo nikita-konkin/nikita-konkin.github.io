@@ -141,6 +141,16 @@
   {% endfor %}
 </div>
 <p>{{ page.voices_credits }}</p>
+<h2>{{ page.english }}</h2>
+<p>{{ page.english_text }}</p>
+<div class="stations">
+  {% for joke in site.data.oborbot_english %}
+    {% assign reply = 'reply_' | append: page.lang %}
+    {% assign src = '/assets/oborbot/english/' | append: joke.clip | append: '.m4a' %}
+    <figure class="station"><figcaption><strong lang="en">{{ joke.line }}</strong><br>{{ page.english_reply }}: {{ joke[reply] }}</figcaption><audio controls preload="none" src="{{ src | relative_url }}" aria-label="{{ joke.line }}"></audio></figure>
+  {% endfor %}
+</div>
+<p>{{ page.english_credits }}</p>
 <h2>{{ page.radio }}</h2>
 <p>{{ page.music }}</p>
 <div class="stations">
