@@ -187,3 +187,17 @@ def test_game_page_links_to_the_source_repository() -> None:
     game = next(project for project in projects if project["slug"] == "oborbot")
     template = _read_text(ROOT / "_includes" / "page_oborbot.html")
     assert game.get("repo") == "https://github.com/nikita-konkin/oborbot-truck" and '<a class="button" href="{{ game.repo }}">' in template.partition("<iframe")[0], "Game source button is missing above the trailer"
+
+
+@pytest.mark.smoke
+@pytest.mark.parametrize("page", ["oborbot.html", "en/oborbot.html"])
+def test_game_page_links_to_the_full_project(page: str) -> None:
+    template = _read_text(ROOT / "_includes" / "page_oborbot.html")
+    assert _front_matter(ROOT / page).get("project") and '<a class="button" href="https://disk.konkin-nikita.ru/s/DfadpcprFEpRfyK">{{ page.project }}</a>' in template.partition("<iframe")[0], f"{page} does not link to the full project"
+
+
+@pytest.mark.smoke
+@pytest.mark.parametrize("page", ["oborbot.html", "en/oborbot.html"])
+def test_game_page_shows_the_project_password(page: str) -> None:
+    template = _read_text(ROOT / "_includes" / "page_oborbot.html")
+    assert _front_matter(ROOT / page).get("password") and "<p>{{ page.password }} <code>PxZcwGqYGk</code></p>" in template.partition("<iframe")[0], f"{page} does not show the project password"
