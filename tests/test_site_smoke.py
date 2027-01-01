@@ -205,6 +205,27 @@ def test_game_map_exists_in_each_language(lang: str) -> None:
 
 
 @pytest.mark.smoke
+def test_game_radio_has_a_recording_of_each_station() -> None:
+    stations = yaml.safe_load(_read_text(ROOT / "_data" / "oborbot_radio.yml"))
+    tracks = {path.stem for path in (ROOT / "assets" / "oborbot" / "radio").glob("*.m4a")}
+    assert len(stations) == 6 and {item["track"] for item in stations} == tracks, "Radio section lacks a recording of some station"
+
+
+@pytest.mark.smoke
+def test_game_radio_waits_for_the_listener() -> None:
+    template = _read_text(ROOT / "_includes" / "page_oborbot.html")
+    assert '<audio controls preload="none"' in template, "Radio recordings do not wait for the listener"
+
+
+@pytest.mark.smoke
+@pytest.mark.parametrize("page", ["oborbot.html", "en/oborbot.html"])
+@pytest.mark.parametrize("source", ["https://newc-42.itch.io/spacewave", "https://freesound.org/s/581829/", "OpenAI"])
+def test_game_page_credits_each_music_source(page: str, source: str) -> None:
+    template = _read_text(ROOT / "_includes" / "page_oborbot.html")
+    assert source in _front_matter(ROOT / page).get("credits", "") and "{{ page.credits }}" in template, f"{page} does not credit {source}"
+
+
+@pytest.mark.smoke
 @pytest.mark.parametrize("endpoint", ["downloads.json", "total"])
 def test_game_page_does_not_expose_download_statistics(endpoint: str) -> None:
     template = _read_text(ROOT / "_includes" / "page_oborbot.html")

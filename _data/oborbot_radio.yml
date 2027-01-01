@@ -1,0 +1,36 @@
+- track: winter
+  dial: FM 102.4
+  ru: Зимняя волна 2033
+  en: Winter Wave 2033
+  style_ru: электроника для дороги по льду
+  style_en: electronic music for the ice road
+- track: night
+  dial: FM 88.9
+  ru: Ночной эфир
+  en: Night Broadcast
+  style_ru: спокойный lo-fi
+  style_en: quiet lo-fi
+- track: basement
+  dial: FM 93.6
+  ru: Подвал FM
+  en: Basement FM
+  style_ru: мрачный фонк и глубокий бас
+  style_en: dark phonk and deep bass
+- track: cassette
+  dial: FM 97.3
+  ru: Последняя кассета
+  en: Last Cassette
+  style_ru: постпанк в духе девяностых
+  style_en: post-punk with a nineties sound
+- track: trucker
+  dial: FM 105.7
+  ru: Дальнобой
+  en: Long Haul
+  style_ru: дорожные баллады под гитару
+  style_en: road ballads on guitar
+- track: neon
+  dial: FM 94.7
+  ru: Неон 2033
+  en: Neon 2033
+  style_ru: ретровейв для ночного города
+  style_en: synthwave for the city at night

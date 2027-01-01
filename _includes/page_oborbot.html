@@ -132,4 +132,19 @@
 <p>{{ page.viewers_note }}</p>
 <h2>{{ page.radio }}</h2>
 <p>{{ page.music }}</p>
+<div class="stations">
+  {% for station in site.data.oborbot_radio %}
+    {% assign style = 'style_' | append: page.lang %}
+    {% assign src = '/assets/oborbot/radio/' | append: station.track | append: '.m4a' %}
+    <figure class="station"><figcaption><strong>{{ station[page.lang] }}</strong><br>{{ station.dial }} · {{ station[style] }}</figcaption><audio controls preload="none" src="{{ src | relative_url }}" aria-label="{{ station[page.lang] }}"></audio></figure>
+  {% endfor %}
+</div>
+<p>{{ page.credits }}</p>
+<script>
+  document.addEventListener('play', function (event) {
+    document.querySelectorAll('.station audio').forEach(function (audio) {
+      if (audio !== event.target) audio.pause();
+    });
+  }, true);
+</script>
 <a class="button button--small" href="{{ page.url | remove: 'oborbot/' | relative_url }}#oborbot">← {{ page.back }}</a>

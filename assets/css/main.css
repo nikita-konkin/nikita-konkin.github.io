@@ -1482,6 +1482,28 @@ h4,
   color: var(--text-muted);
 }
 
+.prose .stations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.prose .station {
+  margin: 0;
+}
+
+.prose .station figcaption {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.prose .station audio {
+  display: block;
+  width: 100%;
+}
+
 /* A desktop capture on its own line: the column's width, or the max= cap. */
 .prose .screen-wide {
   margin: 1.5rem auto 1.75rem;
