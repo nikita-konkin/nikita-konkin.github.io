@@ -218,6 +218,12 @@ def test_game_radio_waits_for_the_listener() -> None:
 
 
 @pytest.mark.smoke
+def test_game_radio_stops_the_previous_download() -> None:
+    template = _read_text(ROOT / "_includes" / "page_oborbot.html")
+    assert "audio.src = audio.src.split('#')[0] + '#t=' + audio.currentTime" in template, "Radio keeps downloading the previous station"
+
+
+@pytest.mark.smoke
 @pytest.mark.parametrize("page", ["oborbot.html", "en/oborbot.html"])
 @pytest.mark.parametrize("source", ["https://newc-42.itch.io/spacewave", "https://freesound.org/s/581829/", "OpenAI"])
 def test_game_page_credits_each_music_source(page: str, source: str) -> None:

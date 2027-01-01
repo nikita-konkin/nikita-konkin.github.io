@@ -143,7 +143,8 @@
 <script>
   document.addEventListener('play', function (event) {
     document.querySelectorAll('.station audio').forEach(function (audio) {
-      if (audio !== event.target) audio.pause();
+      if (audio === event.target || (audio.paused && audio.networkState !== audio.NETWORK_LOADING)) return;
+      audio.src = audio.src.split('#')[0] + '#t=' + audio.currentTime;
     });
   }, true);
 </script>
