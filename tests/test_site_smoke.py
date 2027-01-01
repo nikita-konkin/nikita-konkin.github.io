@@ -175,6 +175,36 @@ def test_game_page_helps_with_a_damaged_android_download(page: str, size: str) -
 
 
 @pytest.mark.smoke
+@pytest.mark.parametrize("page", ["oborbot.html", "en/oborbot.html"])
+@pytest.mark.parametrize("section", ["news", "controls", "needs", "saves", "atlas", "viewers"])
+def test_game_page_explains_each_topic(page: str, section: str) -> None:
+    template = _read_text(ROOT / "_includes" / "page_oborbot.html")
+    assert _front_matter(ROOT / page).get(section) and f"page.{section}" in template, f"{page} does not explain {section}"
+
+
+@pytest.mark.smoke
+@pytest.mark.parametrize("page", ["oborbot.html", "en/oborbot.html"])
+@pytest.mark.parametrize("key", ["W", "Space", "C", "Tab", "J", "E", "F5", "Esc"])
+def test_game_page_lists_each_main_key(page: str, key: str) -> None:
+    names = " ".join(row["keys"] for row in _front_matter(ROOT / page).get("controls", []))
+    assert key in names.split(), f"{page} does not list the {key} key"
+
+
+@pytest.mark.smoke
+def test_game_fleet_has_a_photo_of_each_vehicle() -> None:
+    fleet = yaml.safe_load(_read_text(ROOT / "_data" / "oborbot_fleet.yml"))
+    photos = {path.stem for path in (ROOT / "assets" / "oborbot" / "fleet").glob("*.webp")}
+    assert len(fleet) == 22 and {item["photo"] for item in fleet} == photos, "Fleet gallery lacks a photo of some vehicle"
+
+
+@pytest.mark.smoke
+@pytest.mark.parametrize("lang", ["ru", "en"])
+def test_game_map_exists_in_each_language(lang: str) -> None:
+    template = _read_text(ROOT / "_includes" / "page_oborbot.html")
+    assert (ROOT / "assets" / "oborbot" / f"map-{lang}.webp").is_file() and "/assets/oborbot/map-" in template, f"Game page lacks the {lang} map"
+
+
+@pytest.mark.smoke
 @pytest.mark.parametrize("endpoint", ["downloads.json", "total"])
 def test_game_page_does_not_expose_download_statistics(endpoint: str) -> None:
     template = _read_text(ROOT / "_includes" / "page_oborbot.html")

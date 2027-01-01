@@ -25,6 +25,13 @@
 
 <p>{{ page.source_note }}</p>
 
+<h2>{{ page.news }}</h2>
+<p><strong>{{ page.news_date }}</strong></p>
+<ul>
+  {% for item in page.news_items %}<li>{{ item }}</li>
+  {% endfor %}
+</ul>
+
 <h2>{{ page.install }}</h2>
 <details>
   <summary>Android 10+ · ARM64</summary>
@@ -50,11 +57,41 @@
   <summary>Windows · x86_64</summary>
   <p>{{ page.exe }}</p>
 </details>
+<details>
+  <summary>{{ page.needs }}</summary>
+  <table>
+    {% for row in page.needs_rows %}<tr><th scope="row">{{ row.name }}</th><td>{{ row.value }}</td></tr>
+    {% endfor %}
+  </table>
+</details>
+<details>
+  <summary>{{ page.saves }}</summary>
+  <p>{{ page.saves_text }}</p>
+  <p>{{ page.saves_where }}</p>
+  <ul>
+    <li>Windows: <code style="overflow-wrap:anywhere">%APPDATA%\Godot\app_userdata\Оборбот • Заказ ЕЛ-000007</code></li>
+    <li>macOS: <code style="overflow-wrap:anywhere">~/Library/Application Support/Godot/app_userdata/Оборбот • Заказ ЕЛ-000007</code></li>
+    <li>Linux: <code style="overflow-wrap:anywhere">~/.local/share/godot/app_userdata/Оборбот • Заказ ЕЛ-000007</code></li>
+  </ul>
+</details>
+<details>
+  <summary>{{ page.controls_title }}</summary>
+  <table>
+    <tr><th>{{ page.controls_key }}</th><th>{{ page.controls_action }}</th></tr>
+    {% for row in page.controls %}<tr><td><strong>{{ row.keys }}</strong></td><td>{{ row.action }}</td></tr>
+    {% endfor %}
+  </table>
+  <p>{{ page.controls_note }}</p>
+</details>
 <p><small>© OpenStreetMap contributors · <a href="https://www.openstreetmap.org/copyright">ODbL 1.0</a> · <a href="https://disk.konkin-nikita.ru/s/YSXKAcpRPAz7iKg/download" download="2033-NevaBay.zip">{{ page.geodata }} (ZIP)</a></small></p>
 
 <h2>{{ page.campaign }}</h2>
 <p>{{ page.journey }}</p>
 <p>{{ page.route }}</p>
+<h2>{{ page.atlas }}</h2>
+<p>{{ page.atlas_text }}</p>
+{% assign src = '/assets/oborbot/map-' | append: page.lang | append: '.webp' %}
+{% include screen.html src=src wide=true width=1440 height=1597 max=760 caption=page.atlas_caption alt=page.atlas %}
 <h2>{{ page.heading }}</h2>
 <p>{{ page.story }}</p>
 <div class="screens screens-wide">
@@ -68,6 +105,31 @@
 <h2>{{ page.garage }}</h2>
 <p>{{ page.fleet }}</p>
 <p>{{ page.extras }}</p>
+{% assign first = '01,04,17,22' | split: ',' %}
+<div class="screens">
+  {% for item in site.data.oborbot_fleet %}{% if first contains item.photo %}
+    {% assign src = '/assets/oborbot/fleet/' | append: item.photo | append: '.webp' %}
+    {% assign caption = item[page.lang] | append: ' · ' | append: item.drive %}
+    {% include screen.html src=src width=960 height=600 caption=caption %}
+  {% endif %}{% endfor %}
+</div>
+<details>
+  <summary>{{ page.fleet_more }}</summary>
+  <div class="screens">
+    {% for item in site.data.oborbot_fleet %}{% unless first contains item.photo %}
+      {% assign src = '/assets/oborbot/fleet/' | append: item.photo | append: '.webp' %}
+      {% assign caption = item[page.lang] | append: ' · ' | append: item.drive %}
+      {% include screen.html src=src width=960 height=600 caption=caption %}
+    {% endunless %}{% endfor %}
+  </div>
+</details>
+<h2>{{ page.viewers }}</h2>
+<p>{{ page.viewers_text }}</p>
+<table>
+  {% for row in page.viewers_rows %}<tr><td><code>{{ row.command }}</code></td><td>{{ row.action }}</td></tr>
+  {% endfor %}
+</table>
+<p>{{ page.viewers_note }}</p>
 <h2>{{ page.radio }}</h2>
 <p>{{ page.music }}</p>
 <a class="button button--small" href="{{ page.url | remove: 'oborbot/' | relative_url }}#oborbot">← {{ page.back }}</a>

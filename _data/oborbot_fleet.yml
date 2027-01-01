@@ -1,0 +1,88 @@
+- photo: "01"
+  ru: ЗИЛ-130 «Драндулет»
+  en: ZIL-130 “Drandulet”
+  drive: 4×2
+- photo: "02"
+  ru: Электротрицикл «Рейс-Э»
+  en: Reys-E electric trike
+  drive: 3×2
+- photo: "03"
+  ru: ГАЗон NEXT
+  en: GAZon NEXT
+  drive: 4×2
+- photo: "04"
+  ru: Урал-4320
+  en: Ural-4320
+  drive: 6×6
+- photo: "05"
+  ru: КАМАЗ-54901 К5
+  en: KAMAZ-54901 K5
+  drive: 4×2
+- photo: "06"
+  ru: УАЗ-452 «Буханка»
+  en: UAZ-452 “Bukhanka”
+  drive: 4×4
+- photo: "07"
+  ru: Электрофургон «Е-Транзит»
+  en: E-Transit electric van
+  drive: 4×2
+- photo: "08"
+  ru: ГАЗ-53
+  en: GAZ-53
+  drive: 4×2
+- photo: "09"
+  ru: ЗИЛ-4331
+  en: ZIL-4331
+  drive: 4×2
+- photo: "10"
+  ru: Smith Newton EV
+  en: Smith Newton EV
+  drive: 4×2
+- photo: "11"
+  ru: МАЗ-4371 «Зубрёнок»
+  en: MAZ-4371 “Zubryonok”
+  drive: 4×2
+- photo: "12"
+  ru: StreetScooter WORK
+  en: StreetScooter WORK
+  drive: 4×2
+- photo: "13"
+  ru: ГАЗ-66 «Шишига»
+  en: GAZ-66 “Shishiga”
+  drive: 4×4
+- photo: "14"
+  ru: ЗИЛ-131
+  en: ZIL-131
+  drive: 6×6
+- photo: "15"
+  ru: КАМАЗ-43118
+  en: KAMAZ-43118
+  drive: 6×6
+- photo: "16"
+  ru: КрАЗ-255Б «Лаптёжник»
+  en: KrAZ-255B “Laptyozhnik”
+  drive: 6×6
+- photo: "17"
+  ru: Tesla Semi «Трофей Бронки»
+  en: Tesla Semi “Bronka Trophy”
+  drive: 6×4
+- photo: "18"
+  ru: КАМАЗ-65115
+  en: KAMAZ-65115
+  drive: 6×4
+- photo: "19"
+  ru: МАЗ-5440М9
+  en: MAZ-5440M9
+  drive: 4×2
+- photo: "20"
+  ru: Volvo FH Electric
+  en: Volvo FH Electric
+  drive: 4×2
+- photo: "21"
+  ru: ГАЗ-3309
+  en: GAZ-3309
+  drive: 4×2
+- photo: "22"
+  ru: Chevrolet COE
+  en: Chevrolet COE
+  drive: 4×2
